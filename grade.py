@@ -17,4 +17,3 @@ if __name__ == "__main__":
     score = float(input("กรอกคะแนน (0-100): "))
     grade = calculate_grade(score)
     print(f"เกรดที่ได้: {grade}")nt(f"เกรดที่ได้: {grade}")nts_data.csv
-*.secret
